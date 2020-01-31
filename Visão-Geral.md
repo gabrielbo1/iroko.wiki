@@ -1,0 +1,2 @@
+# Iroko 
+Ferramenta de software para apoio a comercialização e software e registro de chamados. Dentre as principais funcionalidades temos o gerenciamento de equipes de suporte, abertura de chamados e api para contagem de tráfego de rede bastante útil para aplicações comercializadas na nuvem e com sistema de cobrança baseado no tráfego.

@@ -1,0 +1,2 @@
+# Arquitetura e Diagramas Gerais
+Nesta seção colocaremos e manteremos atualizada a documentação de como o sistema é organizado de maneira a facilitar o entendimento por parte dos interessados em colaborar e ou integrar com as APIs Iroko ou mesmo aqueles que desejem estender e criar demais funcionalidades/software usando como base o Iroko.

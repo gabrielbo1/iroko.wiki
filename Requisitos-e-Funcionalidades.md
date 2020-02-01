@@ -1,5 +1,5 @@
 # Documento de Requisitos e Funcionalidades do Sistema
-Nesta sessão da documentação vamos listar todas funcionalidades desejadas para o sistema, assim que essas funcionalidades ficarem prontas e em uma versão estável colocaremos os prints de tela e uma explicação sobre a mesma, desta maneira esta seção serve tanto para guiar o projeto de desenvolvimento do sistema como a posteriore será o manual de usuário.
+Nesta seção da documentação vamos listar todas funcionalidades desejadas para o sistema, assim que essas funcionalidades ficarem prontas e em uma versão estável colocaremos os prints de tela e uma explicação sobre a mesma, desta maneira esta seção serve tanto para guiar o projeto de desenvolvimento do sistema como a posteriore será o manual de usuário.
 
 |Requisito| Descrição|
 |---|---|
